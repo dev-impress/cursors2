@@ -1,0 +1,16 @@
+/workspace/src/Expenses.Application/bin/Debug/net9.0/Expenses.Application.deps.json
+/workspace/src/Expenses.Application/bin/Debug/net9.0/Expenses.Application.dll
+/workspace/src/Expenses.Application/bin/Debug/net9.0/Expenses.Application.pdb
+/workspace/src/Expenses.Application/bin/Debug/net9.0/Expenses.Domain.dll
+/workspace/src/Expenses.Application/bin/Debug/net9.0/Expenses.Domain.pdb
+/workspace/src/Expenses.Application/obj/Debug/net9.0/Expenses.Application.csproj.AssemblyReference.cache
+/workspace/src/Expenses.Application/obj/Debug/net9.0/Expenses.Application.GeneratedMSBuildEditorConfig.editorconfig
+/workspace/src/Expenses.Application/obj/Debug/net9.0/Expenses.Application.AssemblyInfoInputs.cache
+/workspace/src/Expenses.Application/obj/Debug/net9.0/Expenses.Application.AssemblyInfo.cs
+/workspace/src/Expenses.Application/obj/Debug/net9.0/Expenses.Application.csproj.CoreCompileInputs.cache
+/workspace/src/Expenses.Application/obj/Debug/net9.0/Expenses.Application.sourcelink.json
+/workspace/src/Expenses.Application/obj/Debug/net9.0/Expenses.18266F0E.Up2Date
+/workspace/src/Expenses.Application/obj/Debug/net9.0/Expenses.Application.dll
+/workspace/src/Expenses.Application/obj/Debug/net9.0/refint/Expenses.Application.dll
+/workspace/src/Expenses.Application/obj/Debug/net9.0/Expenses.Application.pdb
+/workspace/src/Expenses.Application/obj/Debug/net9.0/ref/Expenses.Application.dll

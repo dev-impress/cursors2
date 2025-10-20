@@ -1,0 +1,12 @@
+/workspace/src/Expenses.Domain/bin/Debug/net9.0/Expenses.Domain.deps.json
+/workspace/src/Expenses.Domain/bin/Debug/net9.0/Expenses.Domain.dll
+/workspace/src/Expenses.Domain/bin/Debug/net9.0/Expenses.Domain.pdb
+/workspace/src/Expenses.Domain/obj/Debug/net9.0/Expenses.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/workspace/src/Expenses.Domain/obj/Debug/net9.0/Expenses.Domain.AssemblyInfoInputs.cache
+/workspace/src/Expenses.Domain/obj/Debug/net9.0/Expenses.Domain.AssemblyInfo.cs
+/workspace/src/Expenses.Domain/obj/Debug/net9.0/Expenses.Domain.csproj.CoreCompileInputs.cache
+/workspace/src/Expenses.Domain/obj/Debug/net9.0/Expenses.Domain.sourcelink.json
+/workspace/src/Expenses.Domain/obj/Debug/net9.0/Expenses.Domain.dll
+/workspace/src/Expenses.Domain/obj/Debug/net9.0/refint/Expenses.Domain.dll
+/workspace/src/Expenses.Domain/obj/Debug/net9.0/Expenses.Domain.pdb
+/workspace/src/Expenses.Domain/obj/Debug/net9.0/ref/Expenses.Domain.dll
