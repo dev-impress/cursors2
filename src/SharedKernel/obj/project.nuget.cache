@@ -1,0 +1,38 @@
+{
+  "version": 2,
+  "dgSpecHash": "pT1vDck7dDw=",
+  "success": true,
+  "projectFilePath": "/workspace/src/SharedKernel/SharedKernel.csproj",
+  "expectedPackageFiles": [
+    "/home/ubuntu/.nuget/packages/ardalis.specification/9.0.0/ardalis.specification.9.0.0.nupkg.sha512",
+    "/home/ubuntu/.nuget/packages/fluentresults/4.0.0/fluentresults.4.0.0.nupkg.sha512",
+    "/home/ubuntu/.nuget/packages/microsoft.extensions.logging.abstractions/2.1.1/microsoft.extensions.logging.abstractions.2.1.1.nupkg.sha512",
+    "/home/ubuntu/.nuget/packages/system.threading.tasks.extensions/4.5.4/system.threading.tasks.extensions.4.5.4.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1603",
+      "level": "Warning",
+      "message": "SharedKernel depends on Ardalis.Specification (>= 8.0.1) but Ardalis.Specification 8.0.1 was not found. Ardalis.Specification 9.0.0 was resolved instead.",
+      "projectPath": "/workspace/src/SharedKernel/SharedKernel.csproj",
+      "warningLevel": 1,
+      "filePath": "/workspace/src/SharedKernel/SharedKernel.csproj",
+      "libraryId": "Ardalis.Specification",
+      "targetGraphs": [
+        "net9.0"
+      ]
+    },
+    {
+      "code": "NU1603",
+      "level": "Warning",
+      "message": "SharedKernel depends on FluentResults (>= 3.17.0) but FluentResults 3.17.0 was not found. FluentResults 4.0.0 was resolved instead.",
+      "projectPath": "/workspace/src/SharedKernel/SharedKernel.csproj",
+      "warningLevel": 1,
+      "filePath": "/workspace/src/SharedKernel/SharedKernel.csproj",
+      "libraryId": "FluentResults",
+      "targetGraphs": [
+        "net9.0"
+      ]
+    }
+  ]
+}

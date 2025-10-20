@@ -1,0 +1,6 @@
+@ReceiptsService_HostAddress = http://localhost:5239
+
+GET {{ReceiptsService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
